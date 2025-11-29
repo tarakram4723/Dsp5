@@ -1,0 +1,61 @@
+                                     ---steps to analyse data---
+                           manufactoring_line productivity downtime factors
+---------------------------------------------------------------------------------------------------
+
+Dataset: had four diff data sets for analysis.
+1.line_productivity
+2.downtime_factor
+3.product
+4.batches errors
+
+
+step1:
+understand the data set.
+-This dataset gives us the manufacturing - downtime.
+-understanding the downtime factors
+-how many products
+-batch records
+-minimum batch time
+
+step2:
+
+understand the relations b/w the cols
+-product vs start to end time- only working on few product so we can increase the another productivity also 
+-operator vs product--factor 4, 6,7 getting high error on this factors
+-date vs product --- the operator assigned to work on specific products are scheduled according to the following dates
+batch count vs operator--the batches experiencing errors or the machines faults 
+step3:
+from the dataset
+-batch performance
+-downtime analysis
+-operator efficiency
+-product analysis
+
+step4:
+find unique values for cols and use these unique values to group
+step5:
+now generate graphs
+
+Improve production planning :
+
+Batch scheduling analyze the data .
+to ensure that products with higher efficiency are during peak production times.
+
+so  Downtime:
+
+Identify the major downtime factors machine adjustments are significant issues.
+so invest in maintenance or operator training to reduce this downtime
+
+Operator errors :
+
+Where operators frequently encounter issues are facing errors significantly to downtime
+targeted that point and give to the training can improve the overall efficiency
+Its a human errors not a machine mistakes. so we are training people to resolve those
+human errors.
+
+objective:
+so my objective is to reduce the down time factors and increase the productivity.
+
+Conclusion: 
+By analyzing data, insights are: business can enhance operational efficiency, reduce
+downtime and improve productivity.
